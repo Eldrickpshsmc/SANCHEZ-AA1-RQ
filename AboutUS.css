@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8f9fa;
+  color: #000000;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ca4ec0;
+  color: #fff;
+  padding: 15px 30px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+
+ 
+  background-image: url('Header.png'); 
+  background-size: cover;   
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white; /
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.title {
+    font-family: "Georgia", "Times New Roman", serif; 
+  font-size: 40px;  
+  font-weight: bold; 
+  letter-spacing: 1px;
+  margin-left: 22px;
+}
+
+nav a {
+  color: #000;
+  background: #cfdff7;
+  padding: 10px 15px;
+  margin: 0 5px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+nav a.signup-btn {
+  background: #4cafef;
+  font-weight: bold;
+  color: white;
+}
+
+nav a:hover {
+  background: #9ebce6;
+}
+
+/* Section styling */
+section {
+  padding: 30px;
+  background: #fff;
+  margin: 20px auto;
+  max-width: 1000px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background: #f2f2f2;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.image-box {
+  width: 30%;
+  margin: 10px 0;
+}
+
+.image-box img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Call to Action */
+.cta {
+  text-align: center;
+  background: #cfe2f3;
+  padding: 40px 20px;
+}
+
+.cta .btn {
+  display: inline-block;
+  background: #0077cc;
+  color: #fff;
+  padding: 12px 25px;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.cta .btn:hover {
+  background: #005fa3;
+}
+
+/* Footer */
+footer {
+  background: #444;
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  margin-top: 60px;
+}
+
+.sprite {
+  display: inline-block;
+  background-image: url("download\ \(2\).png"); /* Correct path */
+  background-repeat: no-repeat;
+  margin: 0 5px;
+  transition: 0.3s ease;
+}
+
+/* Individual icons with correct positions and sizes */
+.icon-facebook {
+  width: 31px;
+  height: 35px;
+  background-position: -51px -9px;
+}
+
+.icon-instagram {
+  width: 33px;
+  height: 34px;
+  background-position: -11px -10px;
+}
+
+.sprite:hover {
+  transform: translateY(-3px);
+}
+
+/* Link Boxes (for homepage only) */
+.link-boxes {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 30px auto;
+  max-width: 1000px;
+  gap: 20px;
+}
+
+.link-boxes .box {
+  flex: 1;
+  text-align: center;
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.link-boxes .box h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.link-boxes .box p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.link-boxes .btn {
+  display: inline-block;
+  background: #0077cc;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-boxes .btn:hover {
+  background: #005fa3;
+}
+
+/* About Page Specific */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.profile .desc {
+  flex: 1;
+}
+
+.links ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.links li {
+  margin: 10px 0;
+}
+
+.links a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}

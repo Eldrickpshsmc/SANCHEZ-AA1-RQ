@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up | UniSVA Lösen HUB</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <img src="UNISVALOGO.png" width="150">
+  <div class="title">UniSVA Lösen HUB</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="articles.html">Articles</a>
+    <a href="Soln.html">Solutions</a>
+    <a href="signUP.html" class="signup-btn">Sign Up</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="form-box">
+  <h2>Sign Up</h2>
+
+  <form onsubmit="return validateForm()">
+
+    <!-- PERSONAL INFO -->
+    <h3>Personal Info</h3>
+
+    Full Name:<br>
+    <input type="text" id="name"><br>
+    <span id="nameError"></span><br>
+
+    Birthdate:<br>
+    <input type="date" id="birth"><br>
+    <span id="birthError"></span><br>
+
+    Sex:<br>
+    <input type="radio" name="sex"> Male
+    <input type="radio" name="sex"> Female<br>
+    <span id="sexError"></span><br>
+
+    Email:<br>
+    <input type="text" id="email"><br>
+    <span id="emailError"></span><br>
+
+    <!-- ACCOUNT -->
+    <h3>Account</h3>
+
+    Username:<br>
+    <input type="text" id="username"><br>
+    <span id="userError"></span><br>
+
+    Password:<br>
+    <input type="password" id="password"><br>
+    <span id="passError"></span><br>
+
+    Confirm Password:<br>
+    <input type="password" id="confirm"><br>
+    <span id="confirmError"></span><br>
+
+    <!-- QUESTIONS -->
+    <h3>Advocacy Questions</h3>
+
+    Main issue:<br>
+    <select id="issue">
+      <option value="">-- choose --</option>
+      <option>Education</option>
+      <option>Income</option>
+      <option>Healthcare</option>
+    </select><br>
+    <span id="issueError"></span><br>
+
+    Actions you support:<br>
+    <input type="checkbox" name="actions"> Donate
+    <input type="checkbox" name="actions"> Volunteer
+    <input type="checkbox" name="actions"> Share info<br>
+    <span id="actionError"></span><br>
+
+    Participation:<br>
+    <input type="radio" name="part"> Weekly
+    <input type="radio" name="part"> Monthly
+    <input type="radio" name="part"> Rarely<br>
+    <span id="partError"></span><br><br>
+
+    <button type="submit">Join Us</button>
+
+    <p id="successMsg"></p>
+
+  </form>
+
+  <br>
+  <a href="index.html">Back to Home</a>
+
+</section>
+
+</main>
+
+<footer>
+  <p>© 2025 UniSVA Lösen HUB</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
